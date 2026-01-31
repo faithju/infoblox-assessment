@@ -1,0 +1,289 @@
+[
+  {
+    "source_row_id": "2",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_ip_format",
+        "value": "10.0.1.300",
+        "recommended_action": "Correct IP format (IPv4/IPv6) or mark for review"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP format (IPv4/IPv6) or mark for review",
+      "Provide device type if available"
+    ]
+  },
+  {
+    "source_row_id": "3",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_ip_format",
+        "value": "10.0.1",
+        "recommended_action": "Correct IP format (IPv4/IPv6) or mark for review"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP format (IPv4/IPv6) or mark for review"
+    ]
+  },
+  {
+    "source_row_id": "4",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_ip_format",
+        "value": "10.0.1.1.2",
+        "recommended_action": "Correct IP format (IPv4/IPv6) or mark for review"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP format (IPv4/IPv6) or mark for review"
+    ]
+  },
+  {
+    "source_row_id": "5",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "ipv6_zone_index_stripped",
+        "value": "fe80::1%eth0",
+        "recommended_action": "Verify IPv6 zone index handling if relevant"
+      }
+    ],
+    "recommended_actions": [
+      "Verify IPv6 zone index handling if relevant"
+    ]
+  },
+  {
+    "source_row_id": "6",
+    "issues": [
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available",
+      "Provide device type if available"
+    ]
+  },
+  {
+    "source_row_id": "7",
+    "issues": [
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available",
+      "Provide device type if available"
+    ]
+  },
+  {
+    "source_row_id": "8",
+    "issues": [
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available"
+    ]
+  },
+  {
+    "source_row_id": "9",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_ip_format",
+        "value": "abc.def.ghi.jkl",
+        "recommended_action": "Correct IP format (IPv4/IPv6) or mark for review"
+      },
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP format (IPv4/IPv6) or mark for review",
+      "Provide MAC address if available",
+      "Provide device type if available"
+    ]
+  },
+  {
+    "source_row_id": "10",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_ip_format",
+        "value": "192.168.1.-1",
+        "recommended_action": "Correct IP format (IPv4/IPv6) or mark for review"
+      },
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP format (IPv4/IPv6) or mark for review",
+      "Provide MAC address if available",
+      "Provide device type if available"
+    ]
+  },
+  {
+    "source_row_id": "11",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "potential_broadcast",
+        "value": "192.168.1.255",
+        "recommended_action": "Verify if this IP is intended to be a host address"
+      },
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available",
+      "Provide device type if available",
+      "Verify if this IP is intended to be a host address"
+    ]
+  },
+  {
+    "source_row_id": "12",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "potential_network_id",
+        "value": "192.168.1.0",
+        "recommended_action": "Verify if this IP is intended to be a host address"
+      },
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available",
+      "Provide device type if available",
+      "Verify if this IP is intended to be a host address"
+    ]
+  },
+  {
+    "source_row_id": "13",
+    "issues": [
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available"
+    ]
+  },
+  {
+    "source_row_id": "14",
+    "issues": [
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available"
+    ]
+  },
+  {
+    "source_row_id": "15",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "missing",
+        "value": "N/A",
+        "recommended_action": "Provide a valid IP address"
+      },
+      {
+        "field": "mac",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide MAC address if available"
+      },
+      {
+        "field": "device_type",
+        "type": "missing",
+        "value": "",
+        "recommended_action": "Provide device type if available"
+      }
+    ],
+    "recommended_actions": [
+      "Provide MAC address if available",
+      "Provide a valid IP address",
+      "Provide device type if available"
+    ]
+  }
+]
